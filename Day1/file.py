@@ -16,7 +16,7 @@ most = 1
 for item in most_commons:
     most *= item[0]
 
-print(most)
+print("P1:", most)
 
 least_commons = counter.most_common()[:-4:-1]
 
@@ -24,4 +24,4 @@ least = 1
 for item in least_commons:
     least *= item[0]
 
-print(least)
+print("P2:", least)
